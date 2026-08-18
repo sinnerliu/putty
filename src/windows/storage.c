@@ -3,6 +3,10 @@
  * 兼容 Windows 7 及更高版本系统
  */
 
+#include "putty.h"
+#include "storage.h"
+#include "tree234.h"
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -10,15 +14,10 @@
 #include <errno.h>
 #include <ctype.h>
 #include <limits.h>
-#include <windows.h>
 #include <io.h>
 #include <fcntl.h>
 #include <sys/stat.h>
 #include <sys/types.h>
-
-#include "putty.h"
-#include "storage.h"
-#include "tree234.h"
 
 enum {
     INDEX_DIR,
